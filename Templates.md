@@ -1,5 +1,3 @@
-# Template Page
-
 [🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## Common Images
