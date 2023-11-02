@@ -32,10 +32,10 @@ Per iniziare con Squirrel-lair, segui questi passaggi:
    - [Guida all'installazione](installation-guide): Scopri come configurare Squirrel-lair nel tuo ambiente locale.
 
 2. **Schermate Principali**:
-   - [Home + FAQ](link-to-home-faq-screenshot): Descrizione della schermata iniziale, inclusa la sezione FAQ.
-   - [Cerca Schede](link-to-cerca-schede-screenshot): Descrizione della schermata di ricerca delle schede.
-   - [Le Mie Schede](link-to-le-mie-schede-screenshot): Descrizione della schermata delle tue schede.
-   - [I Miei Esercizi](link-to-i-miei-esercizi-screenshot): Descrizione della schermata dei tuoi esercizi.
+   - [Home + FAQ](home-and-faq): Descrizione della schermata iniziale, inclusa la sezione FAQ.
+   - [Cerca Schede](search): Descrizione della schermata di ricerca delle schede.
+   - [Le Mie Schede](templates): Descrizione della schermata delle tue schede.
+   - [I Miei Esercizi](excercises): Descrizione della schermata dei tuoi esercizi.
 
 ## 🇺🇸 English Section
 
@@ -65,10 +65,10 @@ To get started with Squirrel-lair, follow these steps:
    - [Installation Guide](installation-guide): Learn how to set up Squirrel-lair on your local environment.
 
 2. **Main Screenshots**:
-   - [Home + FAQ](link-to-home-faq-screenshot): Description of the initial screen, including the FAQ section.
-   - [Search Templates](link-to-search-templates-screenshot): Description of the templates search screen.
-   - [My Templates](link-to-my-templates-screenshot): Description of your templates screen.
-   - [My Exercises](link-to-my-exercises-screenshot): Description of your exercises screen.
+   - [Home + FAQ](home-and-faq): Description of the initial screen, including the FAQ section.
+   - [Search Templates](search): Description of the templates search screen.
+   - [My Templates](templates): Description of your templates screen.
+   - [My Exercises](exercises): Description of your exercises screen.
 
 ### Contact
 
