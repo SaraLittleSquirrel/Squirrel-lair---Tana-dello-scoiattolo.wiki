@@ -1,5 +1,4 @@
 ---
-
 Squirrel's lair - © 2022 by Sara D. R.
 
 - [Homepage](https://github.com/SaraLittleSquirrel)
