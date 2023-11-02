@@ -29,7 +29,7 @@ Squirrel-lair è un'applicazione web progettata per aiutare bodybuilder ed appas
 Per iniziare con Squirrel-lair, segui questi passaggi:
 
 1. **Installazione**:
-   - [Guida all'installazione](link-to-installation-guide): Scopri come configurare Squirrel-lair nel tuo ambiente locale.
+   - [Guida all'installazione](installation-guide): Scopri come configurare Squirrel-lair nel tuo ambiente locale.
 
 2. **Schermate Principali**:
    - [Home + FAQ](link-to-home-faq-screenshot): Descrizione della schermata iniziale, inclusa la sezione FAQ.
@@ -62,7 +62,7 @@ Squirrel-lair is a web application designed to help bodybuilders and fitness ent
 To get started with Squirrel-lair, follow these steps:
 
 1. **Installation**:
-   - [Installation Guide](link-to-installation-guide): Learn how to set up Squirrel-lair on your local environment.
+   - [Installation Guide](installation-guide): Learn how to set up Squirrel-lair on your local environment.
 
 2. **Main Screenshots**:
    - [Home + FAQ](link-to-home-faq-screenshot): Description of the initial screen, including the FAQ section.
