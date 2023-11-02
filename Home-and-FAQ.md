@@ -1,5 +1,3 @@
-# Home + FAQ
-
 [🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## Pictures
