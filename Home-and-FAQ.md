@@ -3,8 +3,10 @@
 [🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## Pictures
-![home_old](https://github.com/SaraLittleSquirrel/Squirrel-lair---Tana-dello-scoiattolo/assets/105366902/f01408dc-193a-422c-98ce-c2a8db03fda2)
-![faq_old](https://github.com/SaraLittleSquirrel/Squirrel-lair---Tana-dello-scoiattolo/assets/105366902/43183795-9080-4702-a29b-b3f8af2fd569)
+<img src="https://github.com/SaraLittleSquirrel/Squirrel-lair---Tana-dello-scoiattolo/assets/105366902/f01408dc-193a-422c-98ce-c2a8db03fda2" width="70%" height="70%" align='center'>
+
+
+<img src="https://github.com/SaraLittleSquirrel/Squirrel-lair---Tana-dello-scoiattolo/assets/105366902/43183795-9080-4702-a29b-b3f8af2fd569" width="70%" height="70%">
 
 
 ---
