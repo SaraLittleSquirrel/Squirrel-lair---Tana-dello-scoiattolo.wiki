@@ -1,4 +1,4 @@
-[🇮🇹 Sezione in Italiano](#sezione-in-italiano) | [🇺🇸 English Section](#english-section)
+[🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## Search page
 <img src="https://github.com/SaraLittleSquirrel/Squirrel-lair---Tana-dello-scoiattolo/assets/105366902/847c6c0d-190e-4b67-a945-a3d96dd72ee4" width="70%" height="70%">
