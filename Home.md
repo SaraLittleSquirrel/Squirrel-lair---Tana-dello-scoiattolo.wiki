@@ -2,7 +2,7 @@
 
 Benvenuti nella Wiki del Progetto Squirrel-lair - Tana dello Scoiattolo!
 
-[🇮🇹 Sezione in Italiano](#sezione-in-italiano) | [🇺🇸 English Section](#english-section)
+[🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## 🇮🇹 Sezione in Italiano
 
