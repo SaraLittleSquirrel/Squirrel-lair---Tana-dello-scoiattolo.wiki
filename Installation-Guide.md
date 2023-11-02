@@ -1,10 +1,7 @@
-# Installation Guide
-
-Seguire questi passaggi per configurare ed eseguire Squirrel-lair localmente sul proprio sistema.
-
 [🇮🇹 Sezione in Italiano](#-sezione-in-italiano) | [🇺🇸 English Section](#-english-section)
 
 ## 🇮🇹 Sezione in Italiano
+Seguire questi passaggi per configurare ed eseguire Squirrel-lair localmente sul proprio sistema.
 
 1. **Clonare o Scaricare il Repository**
 
